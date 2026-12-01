@@ -1,33 +1,33 @@
 {
-  "atualizado_em": "2026-11-30T11:27:00+00:00",
+  "atualizado_em": "2026-12-01T12:32:21+00:00",
   "modelos_total": 48,
   "ofertas": [
     {
       "id": "radargpu-placas-rtx509032gb",
       "modelo": "RTX 5090 32 GB",
-      "preco": 30299.0,
+      "preco": 30699.0,
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-5090/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx508016gb",
       "modelo": "RTX 5080 16 GB",
-      "preco": 12999.99,
+      "preco": 12870.81,
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-5080/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx5070ti16gb",
       "modelo": "RTX 5070 Ti 16 GB",
-      "preco": 9599.99,
+      "preco": 10999.99,
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-5070-ti/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx507012gb",
@@ -36,16 +36,16 @@
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-5070/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx5060ti16gb",
       "modelo": "RTX 5060 Ti 16 GB",
-      "preco": 5129.99,
+      "preco": 5199.99,
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-5060-ti/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx5060ti8gb",
@@ -54,7 +54,7 @@
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-5060-ti-8gb/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx50608gb",
@@ -63,16 +63,16 @@
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-5060/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx50508gb",
       "modelo": "RTX 5050 8 GB",
-      "preco": 2685.45,
+      "preco": 3313.84,
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-5050/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx4060ti8gb",
@@ -81,7 +81,7 @@
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-4060-ti/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx40608gb",
@@ -90,7 +90,7 @@
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-4060/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx308010gb",
@@ -99,25 +99,25 @@
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-3080/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx30708gb",
       "modelo": "RTX 3070 8 GB",
-      "preco": 3267.93,
+      "preco": 3499.9,
       "moeda": "BRL",
-      "loja": "KaBuM! · RadarGPU",
+      "loja": "Bemol · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-3070/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx3060ti8gb",
       "modelo": "RTX 3060 Ti 8 GB",
-      "preco": 2999.99,
+      "preco": 3779.99,
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-3060-ti/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx306012gb",
@@ -126,7 +126,7 @@
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-3060/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rtx30508gb",
@@ -135,25 +135,25 @@
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rtx-3050/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rx9070xt16gb",
       "modelo": "RX 9070 XT 16 GB",
-      "preco": 7560.0,
+      "preco": 8098.95,
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rx-9070-xt/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rx9070gre12gb",
       "modelo": "RX 9070 GRE 12 GB",
-      "preco": 8931.78,
+      "preco": 5799.0,
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rx-9070-gre/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rx907016gb",
@@ -162,7 +162,7 @@
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rx-9070/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rx9060xt16gb",
@@ -171,7 +171,7 @@
       "moeda": "BRL",
       "loja": "WebContinental · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rx-9060-xt/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rx9060xt8gb",
@@ -180,16 +180,16 @@
       "moeda": "BRL",
       "loja": "WebContinental · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rx-9060-xt-8gb/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rx7600xt16gb",
       "modelo": "RX 7600 XT 16 GB",
-      "preco": 3443.33,
+      "preco": 4068.62,
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rx-7600-xt/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rx76008gb",
@@ -198,7 +198,7 @@
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rx-7600/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rx6800xt16gb",
@@ -207,7 +207,7 @@
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rx-6800-xt/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-rx6700xt12gb",
@@ -216,7 +216,7 @@
       "moeda": "BRL",
       "loja": "KaBuM! · RadarGPU",
       "url": "https://radargpu.com.br/gpu/rx-6700-xt/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     },
     {
       "id": "radargpu-placas-arcb57010gb",
@@ -225,7 +225,7 @@
       "moeda": "BRL",
       "loja": "WebContinental · RadarGPU",
       "url": "https://radargpu.com.br/gpu/arc-b570/",
-      "fonte_em": "29/11 às 17h"
+      "fonte_em": null
     }
   ],
   "erros": []
